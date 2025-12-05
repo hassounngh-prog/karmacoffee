@@ -1,0 +1,32 @@
+/* ========================================
+   Gallery Page Styles - gallery.css
+   Photo gallery with clickable images
+   ======================================== */
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-item {
+    border-radius: var(--radius-large);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    height: 250px;
+    flex: 1 1 300px;
+    max-width: 400px;
+    display: block;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}

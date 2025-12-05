@@ -1,0 +1,69 @@
+/* ========================================
+   Menu Page Styles - menu.css
+   Menu, Coffee, Tea, Pastries, Lunch pages
+   ======================================== */
+
+/* Menu Categories Navigation */
+.menu-categories {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.menu-categories a {
+    background-color: var(--color-primary);
+    color: var(--color-text-white);
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.menu-categories a.active,
+.menu-categories a:hover {
+    background-color: var(--color-bg-secondary);
+}
+
+/* Menu Items Grid */
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background-color: var(--color-bg-secondary);
+    border-radius: var(--radius-large);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-item-content {
+    padding: 20px;
+}
+
+.menu-item-content h3 {
+    color: var(--color-text-white);
+    margin-bottom: 10px;
+}
+
+.menu-item-content p {
+    margin-bottom: 15px;
+    color: var(--color-text-light);
+}
+
+.price {
+    font-weight: bold;
+    color: var(--color-primary);
+    font-size: 18px;
+}

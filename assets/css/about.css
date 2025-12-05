@@ -1,0 +1,69 @@
+/* ========================================
+   About Page Styles - about.css
+   About content and team section
+   ======================================== */
+
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.about-text p:last-child {
+    margin-bottom: 0;
+    font-style: italic;
+    color: var(--color-primary);
+}
+
+.about-image {
+    flex: 1;
+    border-radius: var(--radius-large);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Team Section */
+.team {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.team-member {
+    text-align: center;
+    background-color: var(--color-bg-secondary);
+    padding: 20px;
+    border-radius: var(--radius-large);
+    box-shadow: var(--shadow-card);
+}
+
+.team-member img {
+    width: 150px;
+    height: 150px;
+    border-radius: var(--radius-round);
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Responsive - About */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,22 @@
+/* ========================================
+   CSS Variables - variables.css
+   Shared color palette and design tokens
+   ======================================== */
+
+:root {
+    /* Colors */
+    --color-primary: #C69C72;
+    --color-bg-dark: #121212;
+    --color-bg-secondary: #2C2C2C;
+    --color-text-white: #FFFFFF;
+    --color-text-light: #D1D1D1;
+    
+    /* Shadows */
+    --shadow-card: 0 5px 15px rgba(0,0,0,0.1);
+    
+    /* Border Radius */
+    --radius-large: 10px;
+    --radius-round: 50%;
+    --radius-pill: 30px;
+    --radius-small: 4px;
+}
